@@ -1,4 +1,4 @@
-## linux installation
+## Basic installation
 
 Clone te repository
 ```
